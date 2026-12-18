@@ -1,4 +1,3 @@
-"""Train and report the two models from the Streamlit project."""
 
 from pathlib import Path
 
